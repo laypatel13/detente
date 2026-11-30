@@ -10,7 +10,7 @@
 
 *Honest note: I'm a student with exactly one laptop 😭, so the "second laptop" in the demo is a second checkout on the same Mac. Switch doesn't care where the agents run; for real laptops, see [Let the team's laptops in](#let-the-teams-laptops-in).*
 
-Built for [Flip the Switch](https://www.wemakedevs.org/hackathons/switch), Track 01: Best Business Workflow and Track 02: Best Personal or Creative Workflow.
+**Top 20 in [Flip the Switch](https://www.wemakedevs.org/hackathons/switch).** Built for Track 01: Best Business Workflow and Track 02: Best Personal or Creative Workflow.
 
 <a href="https://www.youtube.com/watch?v=obMUDCzWLgg"><img src="art/demo/collision.gif" width="900" alt="Two agents' changes merge in git with 0 conflicts but crash the app; Detente's tower sees both flights on a collision course and holds them"></a>
 
@@ -43,7 +43,7 @@ Opened conflict-create-session-3f1a.
 - **A person decides.** Both flights hold until someone replies `A` or `B` in chat. Never an agent.
 - **No LLM decides anything.** Every clearance and every collision is deterministic Python.
 
-## For judges
+## Try it
 
 Three ways in, quickest first.
 
