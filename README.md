@@ -310,14 +310,6 @@ Tools near this space include MCP Agent Mail, Dibs and Interlock (file leases fo
 | `make test-crash` | The same, and kills Detente mid-collision to prove holds survive a crash. Needs `make api`, not the Docker stack |
 | `make record` | Flies both choices on real Switch, with its own agent, room and database, and rewrites the showcase's recordings |
 
-## How this was built
-
-Built solo by Lay ([laypatel13](https://github.com/laypatel13)) during [Flip the Switch](https://www.wemakedevs.org/hackathons/switch), November 4 to 7, 2026. The first commit is from November 4, and the whole history is here.
-
-- **AI assistance.** Claude Code helped write the code, tests and docs. I made the design calls and committed every change myself. Detente itself calls no LLM: detection is Python's standard `ast` module, so every catch names the exact signature and the exact call.
-- **Check every number.** Each figure in this README comes from a command in this repo: `make test`, `make bench-planted` and `make bench-real`. The results are in [bench/](bench/).
-- **Original art.** Roger the tower and the pixel planes were drawn for this project. Their source is in [art/](art/).
-
 ## Thanks
 
 - The [Switch](https://github.com/sandbox-quantum/switch) team, for the rooms, the agent protocol and Console that Detente stands on.
